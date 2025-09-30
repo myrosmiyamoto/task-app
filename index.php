@@ -45,7 +45,7 @@ function h($s){ return htmlspecialchars((string)$s, ENT_QUOTES | ENT_SUBSTITUTE,
 <html lang="ja">
 <head>
   <meta charset="utf-8">
-  <title>タスク管理（最小CRUD）</title>
+  <title>タスク管理</title>
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <!-- デザインを整えるためにBootstrapを利用 -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
